@@ -3,7 +3,7 @@ Je suis un développeur basé à Tours en deuxième année d'études supérieure
 
 ---
 
-### Projet principal
+### KCenter
 
 Amoureux d'esport, et principalement du club "Karmine Corp", je me suis entrepris à créer la plateforme que je souhaitait utiliser en tant que fidèle supporter. Matchs, statistiques, jeu de cartes virtuel et d'autres sont à retrouver sur le site.
 Ce projet me permet d'explorer de diverses domaines, étant doté d'une architecture complexe et évolutive, pensée pour supporter de lourdes charges de travail. Le site fonctionne de manière totalement automatisé, grâce à la manipulation d'APIs publiques, permettant une latence d'au maximum quelques dizaines de secondes sur les informations affichées.
