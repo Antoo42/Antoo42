@@ -1,4 +1,4 @@
-# 👋 Salut ! Je suis Antonin "Anto42_"
+# 👋 Salut !
 Je suis un développeur basé à Tours en deuxième année d'études supérieures à SUPINFO !
 
 ---
